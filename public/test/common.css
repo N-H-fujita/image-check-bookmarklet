@@ -1,0 +1,78 @@
+body {
+  margin: 0;
+  padding: 24px;
+  font-family: sans-serif;
+  background: #f5f5f5;
+}
+
+.demo-page {
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.product-info {
+  margin-bottom: 16px;
+  padding: 12px;
+  background: #fff;
+  border: 1px solid #ddd;
+}
+
+.swiper {
+  width: 500px;
+  height: 500px;
+  background: #fff;
+  border: 1px solid #ccc;
+}
+
+.swiper-slide img {
+  width: 500px;
+  height: 500px;
+  object-fit: cover;
+}
+
+.result {
+  margin-top: 24px;
+  padding: 16px;
+  background: #fff;
+  border: 1px solid #ccc;
+}
+
+.result-item {
+  margin: 8px 0;
+}
+
+.ok {
+  color: green;
+}
+
+.ng {
+  color: red;
+}
+
+.demo-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  padding: 16px;
+  margin-bottom: 24px;
+  background: #fff;
+  border-bottom: 1px solid #ccc;
+}
+
+.demo-nav {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.demo-nav a {
+  padding: 8px 12px;
+  color: #333;
+  text-decoration: none;
+  background: #f0f0f0;
+  border-radius: 4px;
+}
+
+.demo-nav a:hover {
+  background: #ddd;
+}
