@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { MainImageCheck } from "./checks/MainImageCheck";
 import Tabs from "./ui/Tabs";
 
 export default function App({ onClose }) {
@@ -9,6 +10,21 @@ export default function App({ onClose }) {
     { id: "tab3", label: "タブ3" },
   ];
   const [activeTab, setActiveTab] = useState(tabs[0]?.id);
+
+  let sliderImages = [...document.querySelectorAll(".swiper-slide img")];
+  console.log(sliderImages);
+
+  /**
+   * swiperのスライドがループしている場合、最初と最後に同じ画像が入るため、それを除外する
+   * ※swiperのバージョンによっては、ループ用のスライドが存在しない場合もある。
+   * 下記使用しており、この場合スライド存在しなかったのでコメントアウト
+   * https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"
+   */
+  // if (sliderImages.length >= 3) {
+  //   sliderImages = sliderImages.slice(1, -1);
+  // }
+
+  const mainImage = sliderImages.find(img => /main/i.test(img.src));
 
   return (
     <div className="bc-modal">
@@ -24,7 +40,7 @@ export default function App({ onClose }) {
 
       {/* コンテンツ */}
       <div className="bc-content">
-        {activeTab === "tab1" && (<div>タブ1の内容</div>)}
+        {activeTab === "tab1" && (<MainImageCheck image={mainImage} />)}
         {activeTab === "tab2" && (<div>タブ2の内容</div>)}
         {activeTab === "tab3" && (<div>タブ3の内容</div>)}
       </div>
