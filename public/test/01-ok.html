@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <title>01 OKパターン</title>
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.css">
   <link rel="stylesheet" href="./common.css">
 </head>
 <body>
@@ -14,20 +14,72 @@
       商品番号: <span class="product-code">ABC123</span>
     </div>
 
-    <div class="swiper">
-      <div class="swiper-wrapper">
-        <div class="swiper-slide"><img src="/public/test/images/ABC123_main.jpg" alt=""></div>
-        <div class="swiper-slide"><img src="/public/test/images/ABC123_sub1.jpg" alt=""></div>
-        <div class="swiper-slide"><img src="/public/test/images/ABC123_sub2.jpg" alt=""></div>
+    <section class="product-slider">
+      <div class="swiper main-swiper">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide"><img src="/public/test/images/ABC123_main.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="/public/test/images/ABC123_sub1.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="/public/test/images/ABC123_sub2.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="/public/test/images/ABC123_sub3.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="/public/test/images/ABC123_sub4.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="/public/test/images/ABC123_sub5.jpg" alt=""></div>
+        </div>
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-button-next"></div>
       </div>
-      <div class="swiper-button-prev"></div>
-      <div class="swiper-button-next"></div>
-    </div>
 
-    <div id="result" class="result"></div>
+      <div class="swiper thumb-swiper">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide"><img src="/public/test/images/ABC123_main.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="/public/test/images/ABC123_sub1.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="/public/test/images/ABC123_sub2.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="/public/test/images/ABC123_sub3.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="/public/test/images/ABC123_sub4.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="/public/test/images/ABC123_sub5.jpg" alt=""></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="article">
+      <ul>
+        <li>
+          <div class="article-image"><img src="/public/test/images/ABC123_article1.jpg" alt=""></div>
+          <div class="article-text">
+            <h2>商品説明</h2>
+            <p>この商品はとても素晴らしいです。高品質な素材を使用しており、長持ちします。デザインも洗練されており、どんなシーンにもマッチします。</p>
+          </div>
+        </li>
+        <li>
+          <div class="article-image"><img src="/public/test/images/ABC123_article2.jpg" alt=""></div>
+          <div class="article-text">
+            <h2>商品説明</h2>
+            <p>この商品はとても素晴らしいです。高品質な素材を使用しており、長持ちします。デザインも洗練されており、どんなシーンにもマッチします。</p>
+          </div>
+        </li>
+        <li>
+          <div class="article-image"><img src="/public/test/images/ABC123_article3.jpg" alt=""></div>
+          <div class="article-text">
+            <h2>商品説明</h2>
+            <p>この商品はとても素晴らしいです。高品質な素材を使用しており、長持ちします。デザインも洗練されており、どんなシーンにもマッチします。</p>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <section class="gallery">
+      <h2>ギャラリー</h2>
+      <div class="gallery-images">
+        <img src="/public/test/images/ABC123_gallery1.jpg" alt="">
+        <img src="/public/test/images/ABC123_gallery2.jpg" alt="">
+        <img src="/public/test/images/ABC123_gallery3.jpg" alt="">
+        <img src="/public/test/images/ABC123_gallery4.jpg" alt="">
+        <img src="/public/test/images/ABC123_gallery5.jpg" alt="">
+        <img src="/public/test/images/ABC123_gallery6.jpg" alt="">
+      </div>
+    </section>
   </main>
 
-  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.js"></script>
   <script src="./common.js"></script>
   <script src="./common-header.js"></script>
 </body>
