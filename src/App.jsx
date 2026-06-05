@@ -1,5 +1,6 @@
 import React, { useState } from "react";
 import { MainImageCheck } from "./checks/MainImageCheck";
+import { SubImagesCheck } from "./checks/SubImagesCheck";
 import Tabs from "./ui/Tabs";
 
 export default function App({ onClose }) {
@@ -12,7 +13,6 @@ export default function App({ onClose }) {
   const [activeTab, setActiveTab] = useState(tabs[0]?.id);
 
   let sliderImages = [...document.querySelectorAll(".swiper-slide img")];
-  console.log(sliderImages);
 
   /**
    * swiperのスライドがループしている場合、最初と最後に同じ画像が入るため、それを除外する
@@ -25,6 +25,7 @@ export default function App({ onClose }) {
   // }
 
   const mainImage = sliderImages.find(img => /main/i.test(img.src));
+  const subImages = sliderImages.filter(img => !/main/i.test(img.src));
 
   return (
     <div className="bc-modal">
@@ -41,7 +42,7 @@ export default function App({ onClose }) {
       {/* コンテンツ */}
       <div className="bc-content">
         {activeTab === "tab1" && (<MainImageCheck image={mainImage} />)}
-        {activeTab === "tab2" && (<div>タブ2の内容</div>)}
+        {activeTab === "tab2" && (<SubImagesCheck images={subImages} />)}
         {activeTab === "tab3" && (<div>タブ3の内容</div>)}
       </div>
 

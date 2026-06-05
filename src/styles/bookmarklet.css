@@ -1,12 +1,15 @@
 .bc-modal {
-  width: 510px;
+  width: 520px;
   padding: 16px;
+  max-height: 95vh;
   background: #fff;
   border: 1px solid #ccc;
   border-radius: 12px;
+  display: flex;
+  flex-direction: column;
   position: fixed;
-  top: 24px;
-  left: 24px;
+  top: 10px;
+  left: 10px;
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
   font-family: sans-serif;
   z-index: 999999;
@@ -16,6 +19,7 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
+  flex-shrink: 0;
 }
 
 .bc-title {
@@ -35,6 +39,7 @@
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
+  flex-shrink: 0;
 }
 
 .bc-tab {
@@ -53,7 +58,10 @@
 }
 
 .bc-content {
+  flex: 1;
   margin-top: 12px;
+  min-height: 0px;
+  overflow-y: auto;
 }
 
 .bc-sub-tab-list {
